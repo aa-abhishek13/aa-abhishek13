@@ -23,7 +23,7 @@
       <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
       <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      <a href="https://gooddeedsplus.vercel.app/"><img src="https://img.shields.io/badge/live%20demo-000?style=flat-square&logo=vercel&logoColor=white"/></a>
+      
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/aa-abhishek13/Responsible-AI-DevOps-Incident-Triage-and-Safe-Rollback-Agent">Sentinel — Incident Triage Agent</a></h4>
